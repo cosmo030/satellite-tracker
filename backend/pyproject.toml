@@ -7,12 +7,12 @@ license = "MIT"
 requires-python = ">=3.13,<3.14"
 dependencies = [
     "alembic>=1.14",
-    "fastapi>=0.115",
-    "httpx>=0.28",
+    "fastapi>=0.165.0",
+    "httpx>=0.29.0",
     "psycopg[binary]>=3.3.6",
-    "pydantic>=2.9",
-    "pydantic-settings>=2.6",
-    "sqlalchemy>=2.1",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+    "sqlalchemy>=2.1.9",
     "uvicorn[standard]>=0.54.0",
 ]
 
@@ -81,5 +81,5 @@ dev = [
     "mypy>=1.13",
     "pytest>=8",
     "pytest-cov>=6",
-    "ruff>=0.8",
+    "ruff>=0.17.6",
 ]
